@@ -1,4 +1,4 @@
-# Welcome to the Mitronic-Design Firm wiki!
+# Welcome to the Mitronic Design Firm wiki!
 
 ![Mitronic Design Landing Page by Ashley Rice](https://github.com/ashleysally00/Mitronic-Design/blob/main/MitronicLanding.png)
 
